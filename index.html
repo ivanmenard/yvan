@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ivan Menard Landingin – Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="logo-placeholder"></span>
+
+  <!-- Hamburger button — visible on mobile only -->
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../pygame.html"  onclick="closeMenu()">Pygame</a></li>
+    <li><a href="#home"        onclick="closeMenu()">Homepage</a></li>
+    <li><a href="#about"        onclick="closeMenu()">About Me</a></li>
+    <li><a href="#skills"      onclick="closeMenu()">Skills</a></li>
+    <li><a href="#interests"   onclick="closeMenu()">Interests</a></li>
+    <li><a href="#contact" class="nav-cta" onclick="closeMenu()">Contact Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text">
+    <h1>Hi, I'm <span><b>Ivan Menard Landingin!</b></span></h1>
+    <h2><i><b>Create with vision, move with passion.</b></i></h2>
+    <h3><i>Let every frame and every step tell a story.</i></h3>
+  </div>
+  <img class="hero-img" src="IvanMainPic.png" alt="Ivan Menard Landingin" />
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-row">
+    <div class="about-box">
+      <p>an 18-year-old IT student majoring in Multimedia Arts and Animation, I spend my time
+      balancing life between the computer screen and the dance floor. For me, tech is more than
+      just hardware, it's the tool I use to bring my imagination to life. I'm a mix of quiet focus and
+      high energy, always shifting between creating and performing.</p>
+    </div>
+    <div class="about-img-wrap">
+      <img src="Ivan2ndPic.jpg" alt="About Ivan 1" />
+    </div>
+  </div>
+
+  <div class="about-row reverse">
+    <div class="about-img-wrap">
+      <img src="Ivan3rdPic.png" alt="About Ivan 2" />
+    </div>
+    <div class="about-box">
+      <p>When I'm not studying, I'm either drawing characters from scratch or dancing with the 
+      Steeds Dance Company. I love being creative, whether I'm behind a desk with a pencil or 
+      moving on stage. Whether I'm perfecting a sketch or mastering a new dance routine, I'm 
+      driven by the same goal: to create something that moves people. I'm excited to see how
+      my technical skills in IT and my creative heart in the arts will come together to tell new 
+      stories..</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h4>Technical Skills</h4>
+      <ul>
+        <li>Presentation Design</li>
+        <li>Computer Literacy</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <h4>Strengths</h4>
+      <ul>
+        <li>Creative Problem-Solving</li>
+        <li>Adaptability</li>
+        <li>Effective Communication</li>
+        <li>Collaborative</li>
+        <li>Time Management and Discipline</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top:2.5rem;">
+    <p style="font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--pure-white); margin-bottom:1.2rem; font-weight:600;">Tools &amp; Software Mastery</p>
+    <div class="tools-row">
+
+      <!-- Canva -->
+      <div class="tool-badge">
+        <img src="CANVA LOGO.jpg" />
+        Canva
+      </div>
+
+      <!-- CapCut -->
+      <div class="tool-badge">
+        <img src="CAPCUT LOGO.jpg" />
+        CapCut
+      </div>
+
+      <!-- Microsoft Word -->
+      <div class="tool-badge">
+        <img src="WORD LOGO.webp" />
+        Word
+      </div>
+
+      <!-- Microsoft PowerPoint -->
+      <div class="tool-badge">
+        <img src="PPT LOGO.webp" />
+        PowerPoint
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests">
+  <h2 class="section-title">My Interests</h2>
+  <div class="interests-box">
+   My interests include dancing and drawing, as both allow me to express my creativity and emotions. I also enjoy watching anime, which entertains me while inspiring my imagination through unique stories and artistic styles. In my free time, I like exploring new techniques and ideas to improve my skills in these hobbies.
+  </div>
+
+  <div class="performance-category">
+    <h2>My Performances & Some of my Artworks</h2>
+    <div class="scroll-track">
+      <div class="performance-card"><img src="englishfestperformance.jpg" alt=""/><div class="card-label">English Fest Intermission</div></div>
+      <div class="performance-card"><img src="christmaslightingperformance.jpg" alt=""/><div class="card-label">Christmas Lighting Opening Prod</div></div>
+      <div class="performance-card"><img src="intramsperformance.jpg" alt=""/><div class="card-label">Intrams Intermission</div></div>
+      <div class="performance-card"><img src="binibiniintermissionperformance.jpg" alt=""/><div class="card-label">Binibining UdD Intermission</div></div>
+      <div class="performance-card"><img src="binibiniperformance.jpg" alt=""/><div class="card-label">Binibining UdD Opening Prod</div></div>
+      <div class="performance-card"><img src="hiyasperformance.jpg" alt=""/><div class="card-label">Hiyas ng UdD Opening Prod</div></div>
+      <div class="performance-card"><img src="hiyasopeningprodperformance.jpg" alt=""/><div class="card-label">Hiyas ng UdD Opening Salvo</div></div>
+      <div class="performance-card"><img src="uddannivperformance.jpg" alt=""/><div class="card-label">UdD University Anniversary Intermission</div></div>
+      <div class="performance-card"><img src="art1.jpg" alt=""/><div class="card-label"></div></div>
+      <div class="performance-card"><img src="drawing1.jpg" alt=""/><div class="card-label"></div></div>
+      <div class="performance-card"><img src="drawing2.jpg" alt=""/><div class="card-label"></div></div>
+      <div class="performance-card"><img src="drawing3.jpg" alt=""/><div class="card-label"></div></div>
+      <div class="performance-card"><img src="drawing4.jpg" alt=""/><div class="card-label"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact Information</h2>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <div class="ci-label">Email Address</div>
+      <div class="ci-val"><a href="mailto:ivanmenardlandingin287@gmail.com">ivanmenardlandingin287@gmail.com</a></div>
+    </div>
+    <div class="contact-item">
+      <div class="ci-label">Phone Number</div>
+      <div class="ci-val">09384393392</div>
+    </div>
+    <div class="contact-item">
+      <div class="ci-label">Facebook Account</div>
+      <div class="ci-val"><a href="https://www.facebook.com/ivan.landingin.2024" target="_blank">Ivan Landingin</a></div>
+    </div>
+    <div class="contact-item">
+      <div class="ci-label">Instagram Account</div>
+      <div class="ci-val"><a href="https://www.instagram.com/ivnmnrd?igsh=MWoxd2lpd3BreGkxNA%3D%3D" target="_blank">@ivnmnrd</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; Team Classroom Clash // WEB TECHNOLOGY AND DEVELOPMENT 1 // 12-ITEM-01 2025-2026
+</footer>
+
+<script src="script.js"></script>
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks  = document.getElementById('nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+
+  function closeMenu() {
+    navLinks.classList.remove('open');
+    hamburger.classList.remove('active');
+  }
+</script>
+</body>
+</html>
